@@ -1,6 +1,6 @@
 # Hi there, I'm Nikita 🙂
 
-![Banner](Sapphire_shield IT_support_banner.png)
+![Banner](Sapphire_shield_IT_support_banner.png)
 
 ### 👨‍💻 IT Support Specialist (L1/L2) | Systems Administrator
 
