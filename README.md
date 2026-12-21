@@ -1,23 +1,85 @@
-# Hi there, I'm Nikita 🙂
+# Hi there, I'm Nikita 👋
 
-![Banner](Sapphire_shield_IT_support_banner.png)
+![IT Support Specialist L2](Sapphire_shield_IT_support_banner.png)
 
-### 👨‍💻 IT Support Specialist (L1/L2) | Systems Administrator
+## 👨‍💻 IT Support Specialist · L2 | Systems Administration
 
-I am an experienced IT professional with a solid 3-year background in Technical Support (L1/L2) and IT infrastructure maintenance. I specialize in root cause analysis (RCA), hardware/software troubleshooting, and managing corporate environments (Active Directory, Microsoft 365, Windows Server). I combine strong analytical skills with hands-on technical expertise to resolve complex incidents efficiently and maintain high SLA standards.
+**Reliable support. A security mindset.**
 
-### 🛠️ Tech Stack & Tools
-- **Systems & Admin:** Windows (10/11), Windows Server (2016-2022), Active Directory, Entra ID (Azure AD), Microsoft 365
-- **Networking & Hardware:** LAN/WLAN, TCP/IP, DNS, DHCP, VPN, PC/Laptop Diagnostics, Network Printers
-- **Tools & Processes:** Jira, ServiceNow, SLA Management, SCCM / Intune
-- **Scripting & Web:** PowerShell, Bash, Git, HTML/CSS, API basics (Postman)
+I'm an IT Support Specialist based in Warsaw, Poland, with 3 years of experience in L1/L2 technical support, systems administration, and IT infrastructure maintenance.
 
-### 🚀 Currently working on
-- Automating daily administrative tasks and IT support workflows using **PowerShell**.
-- Expanding my expertise in cloud identity management (**Entra ID**) and endpoint deployment (**Intune**).
-- Delivering fast, reliable, and user-centric technical support for enterprise environments.
+I specialize in troubleshooting complex technical issues, managing Microsoft environments, and supporting enterprise users. My approach combines root cause analysis, proactive problem-solving, and security-conscious IT practices.
 
-### 📫 How to reach me
-- **LinkedIn:** [in/nikita-rysiev](https://www.linkedin.com/in/nikita-rysiev-a4b7921b4/)
-- **Portfolio:** [nikita-portfolio.com.pl](http://www.nikita-portfolio.com.pl)
-- **Email:** nikita.rysiev@gmail.com
+I'm particularly interested in endpoint management, identity and access management, cybersecurity, and IT automation.
+
+---
+
+## 🛠️ Technical Stack
+
+| Category | Technologies & Tools |
+|:---|:---|
+| 🖥️ Operating Systems | Windows 10/11, Windows Server 2016–2022, Linux |
+| 🔐 Identity & Access | Active Directory, Microsoft Entra ID, Group Policy |
+| ☁️ Microsoft Cloud | Microsoft 365, Exchange Online, Teams, OneDrive |
+| 💻 Endpoint Management | Microsoft Intune, SCCM, Device Enrollment |
+| 🌐 Networking | TCP/IP, DNS, DHCP, LAN/WLAN, VPN |
+| 🛡️ Security | Endpoint Security, MFA, Access Management |
+| ⚙️ Automation & Scripting | PowerShell, Bash |
+| 🎫 IT Service Management | ServiceNow, Jira, Incident Management, SLA |
+| 🔧 Hardware & Diagnostics | Laptops, Desktops, Network Printers, Peripherals |
+| 🧩 Development Tools | Git, GitHub, HTML, CSS, Postman |
+
+---
+
+## 🎯 Core Competencies
+
+- L1/L2 technical support and incident resolution
+- Root cause analysis (RCA) and advanced troubleshooting
+- User account, permissions, and access management
+- Microsoft 365 administration and troubleshooting
+- Endpoint deployment, configuration, and maintenance
+- Hardware diagnostics and software deployment
+- Remote and on-site technical support
+- Technical documentation and knowledge base management
+- Security-aware IT operations
+
+---
+
+## 🚀 Currently Working On
+
+- **PowerShell Automation** — simplifying repetitive administrative tasks and support workflows.
+- **Microsoft Intune** — expanding my knowledge of endpoint management and device compliance.
+- **Microsoft Entra ID** — developing expertise in cloud identity and access management.
+- **Cybersecurity** — strengthening my understanding of endpoint protection and secure infrastructure.
+- **IT Infrastructure** — building virtual labs and exploring networking and systems administration.
+
+---
+
+## 📚 Professional Interests
+
+- Systems & Cloud Administration
+- Identity and Access Management (IAM)
+- Endpoint Management & Security
+- Cybersecurity & Infrastructure Protection
+- IT Automation & Scripting
+- Network Administration
+
+---
+
+## 📫 Let's Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nikita-rysiev-a4b7921b4/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-00A878?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nikita-portfolio.com.pl/)
+[![Email](https://img.shields.io/badge/Email-142D48?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nikita.rysiev@gmail.com)
+
+📍 Warsaw, Poland
+
+---
+
+<div align="center">
+
+**Reliable support. A security mindset.**
+
+*Continuously learning. Solving problems. Securing systems.*
+
+</div>
