@@ -1,6 +1,6 @@
 # Hi there, I'm Nikita 🙂
 
-![Banner](IT_Support_Specialist_banner.png)
+![Banner](IT_Support_Specialist_L2_banner.png)
 
 ### 👨‍💻 IT Support Specialist (L1/L2) | Systems Administrator
 
